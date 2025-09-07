@@ -1,0 +1,8 @@
+python可执行文件生成
+1. powershell中进入该文件所在文件夹
+cd "D:\Python learning" //例如
+2. pyinstaller --onefile thatFile.py
+3.生成的文件夹说明
+build/ → 中间编译文件，可以删除。
+dist/ → 你要的 .exe 就在这里。
+recitation_helper.spec → PyInstaller 的配置文件。
