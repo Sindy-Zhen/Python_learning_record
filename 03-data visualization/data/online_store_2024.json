@@ -1,0 +1,66 @@
+{
+    "year": 2024,
+    "store": "Example Online Shop",
+    "monthly_data": [
+        {
+            "month": "Jan",
+            "sales_usd": 8582,
+            "visitors": 25664
+        },
+        {
+            "month": "Feb",
+            "sales_usd": 6346,
+            "visitors": 53710
+        },
+        {
+            "month": "Mar",
+            "sales_usd": 10218,
+            "visitors": 75520
+        },
+        {
+            "month": "Apr",
+            "sales_usd": 12763,
+            "visitors": 20111
+        },
+        {
+            "month": "May",
+            "sales_usd": 14785,
+            "visitors": 56249
+        },
+        {
+            "month": "Jun",
+            "sales_usd": 12382,
+            "visitors": 37747
+        },
+        {
+            "month": "Jul",
+            "sales_usd": 10857,
+            "visitors": 55662
+        },
+        {
+            "month": "Aug",
+            "sales_usd": 5096,
+            "visitors": 23325
+        },
+        {
+            "month": "Sep",
+            "sales_usd": 11257,
+            "visitors": 51140
+        },
+        {
+            "month": "Oct",
+            "sales_usd": 11782,
+            "visitors": 34944
+        },
+        {
+            "month": "Nov",
+            "sales_usd": 9143,
+            "visitors": 37476
+        },
+        {
+            "month": "Dec",
+            "sales_usd": 9169,
+            "visitors": 27985
+        }
+    ]
+}
